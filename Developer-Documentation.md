@@ -15,6 +15,6 @@ com.blackducksoftware.tools.ccimporter.config.CCIConfigurationManager, com.black
 
 CCISingleServerProcessor.performSynchronize() starts and monitors multiple threads to import different subsets of the list of projects.
 
-# Report
+# Results Report
 
 CCIReportGenerator generates a results report.
