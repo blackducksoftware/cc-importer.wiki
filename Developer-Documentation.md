@@ -1,20 +1,20 @@
-## Main class
+## Main classes
 
-com.blackducksoftware.tools.ccimport.CCIProjectImporterHarness
+AddUser: com.blackducksoftware.tools.addusers.UserCreator
+AppAdjuster: com.blackducksoftware.tools.appadjuster.AppAdjusterUtility
+Custom Attribute Populator: com.blackducksoftware.tools.capop.CAPopHarness
+HighSev: com.blackducksoftware.tools.highsev.HighSevHarness
+Remediation Data Loader: com.blackducksoftware.tools.remdataloader.RemDataLoader
+Snapshot: com.blackducksoftware.tools.snapshot.SnapshotUtility
+TeamSync: com.blackducksoftware.tools.teamsync.TeamSync
 
-## Configuration classes
+## Configuration class
 
-com.blackducksoftware.tools.ccimporter.config.CCIConfigurationManager, com.blackducksoftware.tools.ccimporter.config.ProtexConfigManager, com.blackducksoftware.tools.ccimporter.config.CodeCenterConfigManager
+AddUser: com.blackducksoftware.tools.addusers.UserCreatorConfig
+AppAdjuster: com.blackducksoftware.tools.appadjuster.AppAdjusterConfigManager
+Custom Attribute Populator: com.blackducksoftware.tools.capop.CAPopConfigManager
+HighSev: com.blackducksoftware.tools.highsev.HighSevConfigManager
+Remediation Data Loader: com.blackducksoftware.tools.remdataloader.RemDataConfigManager
+Snapshot: com.blackducksoftware.tools.snapshot.SnapshotConfigMgr
+TeamSync: com.blackducksoftware.tools.teamsync.TeamSyncConfig
 
-## Modes
-
-1. Single Protex server mode: CCISingleServerProcessor
-1. Multiple Protex server mode: CCIMultiServerProcessor
-
-## Concurrency
-
-CCISingleServerProcessor.performSynchronize() starts and monitors multiple threads to import different subsets of the list of projects.
-
-## Results Report
-
-CCIReportGenerator generates a results report.
