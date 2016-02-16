@@ -1,3 +1,6 @@
+### Version 1.4.1
+* Implemented a producer/consumer multi-threading approach that will optimize runtime more consistently.
+* Remediated theoretical vulnerabilities CVE-2014-0114 and CVE-2015-6420.
 
 ### Version 1.4.0
 * Open Sourced.
