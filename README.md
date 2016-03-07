@@ -165,6 +165,12 @@ Format ``<projectName>;<version>,<projectName2>;<version2>,etc``
   * Required: No
   * Default: false
 
+* ComponentChangeInterceptor. If set, this property specifies a class (that implements the CompChangeInterceptor interface) that will be invoked to pre/post-process each component add/delete, giving that code an opportunity to take acton based on those adds/delete, and optionally veto the add/delete.
+  * Property name: component.change.interceptor.classname
+  * Command line option: N/A
+  * Required: No
+  * Default: N/A
+
 * Attempt to fix invalid associations. If true, if validate throws a NoRemoteProjectFoundException (this can happen if the originally-associated Protex server has gone offline), disassociate it, and retry (up to twice).
   * Property name: attempt.to.fix.invalid.association
   * Command line option: N/A
