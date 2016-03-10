@@ -1,3 +1,6 @@
+### Version 1.4.2
+* Fixed an issue that caused import to fail when application exists, but is not associated with the Protex project.
+
 ### Version 1.4.1
 * Implemented a producer/consumer multi-threading approach that will optimize runtime more consistently.
 * Remediated theoretical vulnerabilities CVE-2014-0114 and CVE-2015-6420.
