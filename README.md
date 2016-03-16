@@ -170,6 +170,13 @@ Format ``<projectName>;<version>,<projectName2>;<version2>,etc``
   * Command line option: N/A
   * Required: No
   * Default: N/A
+  * Example: To use the SalvageRemediationData component change interceptor: component.change.interceptor.classname=com.blackducksoftware.tools.ccimport.interceptor.SalvageRemediationData
+
+* For the SalvageRemediationData component change interceptor only: Database server name. Tells the SalvageRemediationData the server name of the Protex database server. It uses this to read the deprecated component replacement information. (SDK access will be available in a coming-soon version of Protex.)
+  * Property name: protex.db.server
+  * Command line option: N/A
+  * Required: Only if using the SalvageRemediationData component change interceptor.
+  * Default: N/A
 
 * Attempt to fix invalid associations. If true, if validate throws a NoRemoteProjectFoundException (this can happen if the originally-associated Protex server has gone offline), disassociate it, and retry (up to twice).
   * Property name: attempt.to.fix.invalid.association
@@ -191,7 +198,7 @@ If, after validation, changes are made to the CC app BOM, re-run validation.
   * Required: No
   * Default: false
 
-* Number of threads. In single-server mode: If set, divide the work across this number of client-side threads. It splits the list of projects into subsets, and processes the subsets in parallel in different threads.
+* Number of threads. In single-server mode: If set, divide the work across this number of client-side threads. It creates a thread pool of the specified size, and then feeds tasks (one project per task) into that thread pool for execution.
 In Multi-server mode, this property has no effect.
   * Property name: num.threads
   * Command line option: N/A
