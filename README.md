@@ -170,9 +170,10 @@ Format ``<projectName>;<version>,<projectName2>;<version2>,etc``
   * Command line option: N/A
   * Required: No
   * Default: N/A
-  * Example: To use the SalvageRemediationData component change interceptor: component.change.interceptor.classname=com.blackducksoftware.tools.ccimport.interceptor.SalvageRemediationData
+  * Possible values: component.change.interceptor.classname=com.blackducksoftware.tools.ccimport.interceptor.SalvageRemediationData, component.change.interceptor.classname=com.blackducksoftware.tools.ccimport.interceptor.SalvageRemediationDataAndCompCustAttrData
+  * Notes: SalvageRemediationData salvages vulnerability remediation metadata (target remediation data, actual remediation data, status, comment) by copying it from deprecated components deleted from the BOM to corresponding replacements components added to the BOM. SalvageRemediationDataAndCompCustAttrData does everything SalvageRemediationData does PLUS copies component custom attribute data from deprecated components deleted from the BOM to corresponding replacements components added to the BOM.
 
-* For the SalvageRemediationData component change interceptor only: Database server name. Tells the SalvageRemediationData the server name of the Protex database server. It uses this to read the deprecated component replacement information. (SDK access will be available in a coming-soon version of Protex.)
+* For the SalvageRemediationData and SalvageRemediationDataAndCompCustAttrData component change interceptors only: Database server name. Tells the SalvageRemediationData the server name of the Protex database server. It uses this to read the deprecated component replacement information. (SDK access will be available in a coming-soon version of Protex.)
   * Property name: protex.db.server
   * Command line option: N/A
   * Required: Only if using the SalvageRemediationData component change interceptor.
