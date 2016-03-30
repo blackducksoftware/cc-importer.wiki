@@ -1,3 +1,8 @@
+### Version 1.4.3
+* Added the ability to plug in an optional interceptor, that pre- and post-processes components adds/deletes.
+* Added an interceptor (SalvageRemediationData) that salvages vulnerability remediation metadata (target remediation data, actual remediation data, status, comment) by copying it from deprecated components deleted from the BOM to corresponding replacements components added to the BOM.
+* Added an interceptor (SalvageRemediationDataAndCompCustAttrData) that does everything SalvageRemediationData does PLUS copyies component custom attribute data from deprecated components deleted from the BOM to corresponding replacements components added to the BOM.
+
 ### Version 1.4.2
 * Fixed an issue that caused import to fail when application exists, but is not associated with the Protex project.
 
