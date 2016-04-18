@@ -121,8 +121,9 @@ Note:  Command line format: ``<option>`` ``<space>`` ``<value>``
   * Required: No
   * Default: false
 
-* Custom list of projects. Optional version can be added to list:
-Comma separated pair of name and version. 
+* Custom list of projects. Optional versions can be included in the list (following ;):
+Comma separated pair of name and (optionally) version. If version is not supplied, the value of
+cc.default.app.version is used.
 Format ``<projectName>;<version>,<projectName2>;<version2>,etc``
   * Property name: protex.project.list
   * Command line option: --project
@@ -178,6 +179,12 @@ Format ``<projectName>;<version>,<projectName2>;<version2>,etc``
   * Command line option: N/A
   * Required: Only if using the SalvageRemediationData component change interceptor.
   * Default: N/A
+
+* For the SalvageRemediationData and SalvageRemediationDataAndCompCustAttrData component change interceptors only: Option that supports Code Center versions prior to 7.1.1. Tells the SalvageRemediationData plugin to set the Remediation Status to null when Remediation Status is Unreviewed. When running against Code Center versions prior to 7.1.1, set this property to true. Otherwise, omit this property or set it to false.
+  * Property name: salvage.rem.data.set.unreviewed.as.null
+  * Command line option: N/A
+  * Required: No
+  * Default: false
 
 * Attempt to fix invalid associations. If true, if validate throws a NoRemoteProjectFoundException (this can happen if the originally-associated Protex server has gone offline), disassociate it, and retry (up to twice).
   * Property name: attempt.to.fix.invalid.association
