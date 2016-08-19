@@ -41,6 +41,9 @@ Possible values for ``<prefix>``: protex, cc.
 Passwords are entered in plain text, and then (usually) automatically encrypted in-place by the utility the next time it reads the configuration file. When creating a configuration file, set the value of each password to the password in plain text. The first time the utility reads the file, if the property <prefix>.password.isencrypted is not present, it will encrypt the password and insert the property <prefix>.password.isencrypted=true. To change the password, remove the <prefix>.password.isencrypted property, and set <prefix>.password to the password in plain text. To tell the utility to leave the password as plain text, insert <prefix>.password.isencrypted=false.
 
 # Configuration Properties / Command Line Options
+
+For details on the configuration file syntax, please see [Configuration Files](https://github.com/blackducksoftware/common-framework/wiki/Configuration-Files).
+
 Note:  Command line format: ``<option>`` ``<space>`` ``<value>``
 
 * URL of your Protex server
