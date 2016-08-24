@@ -1,3 +1,6 @@
+### Version 1.4.5
+* Replaced EProperties with Apache Commons Configuration.
+
 ### Version 1.4.4
 * SalvageRemediationData: added support for versions of CC older than 7.1.1 (salvage.rem.data.set.unreviewed.as.null config property).
 
