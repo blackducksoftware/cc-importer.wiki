@@ -1,3 +1,6 @@
+### Version 1.4.6
+* SalvageRemediationData component change interceptor: Fixed handling of encrypted db password
+
 ### Version 1.4.5
 * Replaced EProperties with Apache Commons Configuration.
 
